@@ -1,0 +1,6 @@
+data/
+results/
+scratch/
+__pycache__/
+*.so
+py312/
